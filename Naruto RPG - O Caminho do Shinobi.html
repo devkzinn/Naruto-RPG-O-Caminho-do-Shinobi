@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Naruto RPG – Caminho do Shinobi</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+    <link rel="stylesheet" href="css/estilos-interface.css" />
+  </head>
+  <body>
+    <main>
+      <!-- ===== Tela de criação do personagem ===== -->
+      <section id="cr">
+        <h1>
+          <span class="emoji-modern">🍥</span> Naruto RPG: O Caminho do Shinobi
+        </h1>
+        <div class="c">
+          <p class="creation-intro">
+            Konoha desperta sob um céu tranquilo — mas a paz de uma vila nunca
+            dura para sempre. Crie seu shinobi, encontre aliados e decida que
+            tipo de lenda vai deixar para trás.
+          </p>
+          <div class="creation-identity">
+            <div class="creation-field">
+              <label for="nm">Nome</label>
+              <input
+                type="text"
+                id="nm"
+                maxlength="20"
+                placeholder="Seu nome ninja"
+              />
+            </div>
+            <div class="creation-field">
+              <label for="ag">Idade</label>
+              <input type="number" id="ag" min="6" max="40" value="12" />
+            </div>
+          </div>
+          <section class="appearance-section origin-section" aria-labelledby="originTitle">
+            <div class="appearance-heading">
+              <div>
+                <h4 id="originTitle">Origem e filosofia</h4>
+                <p>Defina o que moldou seu personagem e como ele encara o caminho ninja.</p>
+              </div>
+            </div>
+            <div class="appearance-controls origin-controls">
+              <div class="creation-field">
+                <label for="originChoice">Contexto familiar</label>
+                <select id="originChoice">
+                  <option value="academia">Criado em torno da Academia</option>
+                  <option value="vila">Morador antigo de Konoha</option>
+                  <option value="orfao">Órfão criado pela comunidade</option>
+                  <option value="exterior">Vindo de uma região externa</option>
+                  <option value="nobre">Membro de uma família influente</option>
+                </select>
+              </div>
+              <div class="creation-field">
+                <label for="philosophyChoice">Filosofia shinobi</label>
+                <select id="philosophyChoice">
+                  <option value="protecao">Proteger todos à sua volta</option>
+                  <option value="liberdade">Defender a liberdade individual</option>
+                  <option value="dever">Cumprir o dever acima de tudo</option>
+                  <option value="verdade">Buscar a verdade por meio da investigação</option>
+                  <option value="evolucao">Superar limites pela evolução constante</option>
+                </select>
+              </div>
+              <div class="creation-field">
+                <label for="ambitionChoice">Ambição principal</label>
+                <select id="ambitionChoice">
+                  <option value="honrar">Honrar quem acredita em você</option>
+                  <option value="liderar">Liderar e transformar a vila</option>
+                  <option value="família">Construir uma família e um lar</option>
+                  <option value="conhecimento">Dominar técnicas e conhecimentos</option>
+                  <option value="reconhecimento">Conquistar reconhecimento</option>
+                </select>
+              </div>
+            </div>
+          </section>
+          <section class="appearance-section" aria-labelledby="appearanceTitle">
+            <div class="appearance-heading">
+              <div>
+                <h4 id="appearanceTitle">Aparência do shinobi</h4>
+                <p>Personalize seu personagem e acompanhe o resultado na prévia.</p>
+              </div>
+              <span class="appearance-live">Prévia ao vivo</span>
+            </div>
+            <div class="appearance-layout">
+              <div class="avatar-preview" aria-live="polite">
+                <div id="avatarPreview"></div>
+                <strong id="avatarPreviewName">Seu shinobi</strong>
+                <span id="avatarPreviewDescription">Cabelo curto · olhos escuros · roupa azul</span>
+              </div>
+              <div class="appearance-controls" id="appearanceControls">
+                <div class="creation-field">
+                  <label for="gender">Apresentação</label>
+                  <select id="gender">
+                    <option value="feminine" selected>Feminina</option>
+                    <option value="masculine">Masculina</option>
+                  </select>
+                </div>
+                <div class="creation-field">
+                  <label for="hairStyle">Penteado</label>
+                  <select id="hairStyle">
+                    <option value="long" selected>Comprido</option>
+                  </select>
+                </div>
+                <div class="creation-field">
+                  <label for="outfitStyle">Estilo da roupa</label>
+                  <select id="outfitStyle">
+                    <option value="kunoichi">Túnica com saia-calça</option>
+                    <option value="lightArmor">Jaqueta e placas leves</option>
+                  </select>
+                </div>
+                <div class="creation-field">
+                  <label for="hairColor">Cor do cabelo</label>
+                  <select id="hairColor">
+                    <option value="black">Preto</option>
+                    <option value="blonde">Loiro</option>
+                    <option value="brown" selected>Castanho</option>
+                    <option value="red">Ruivo</option>
+                    <option value="blue">Azul</option>
+                    <option value="white">Branco</option>
+                    <option value="pink">Rosa</option>
+                    <option value="green">Verde</option>
+                  </select>
+                </div>
+                <div class="creation-field">
+                  <label for="eyeColor">Cor dos olhos</label>
+                  <select id="eyeColor">
+                    <option value="dark">Escuros</option>
+                    <option value="blue">Azuis</option>
+                    <option value="green">Verdes</option>
+                    <option value="red">Vermelhos</option>
+                    <option value="purple">Violetas</option>
+                    <option value="amber">Âmbar</option>
+                    <option value="gray">Cinzentos</option>
+                  </select>
+                </div>
+                <div class="creation-field">
+                  <label for="skinTone">Tom de pele</label>
+                  <select id="skinTone">
+                    <option value="light">Claro</option>
+                    <option value="medium" selected>Médio</option>
+                    <option value="tan">Moreno</option>
+                    <option value="olive">Oliva</option>
+                    <option value="dark">Escuro</option>
+                    <option value="deep">Retinto</option>
+                  </select>
+                </div>
+                <div class="creation-field">
+                  <label for="faceMarks">Detalhes do rosto</label>
+                  <select id="faceMarks">
+                    <option value="none">Sem marcas</option>
+                    <option value="whiskers">Marcas nas bochechas</option>
+                    <option value="scar">Cicatriz</option>
+                    <option value="freckles">Sardas</option>
+                  </select>
+                </div>
+                <div class="creation-field">
+                  <label for="outfitColor">Cor da roupa</label>
+                  <select id="outfitColor">
+                    <option value="blue">Azul</option>
+                    <option value="orange">Laranja</option>
+                    <option value="red" selected>Vermelha</option>
+                    <option value="green">Verde</option>
+                    <option value="purple">Roxa</option>
+                    <option value="black">Preta</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </section>
+          <h4>Modo de criação</h4>
+          <div class="g mode-choice">
+            <label
+              ><input
+                type="radio"
+                name="build"
+                value="custom"
+                onchange="updateBuildMode()"
+                checked
+              /><span
+                >Personalizado<small>Escolha o elemento inicial</small></span
+              ></label
+            ><label
+              ><input
+                type="radio"
+                name="build"
+                value="random"
+                onchange="updateBuildMode()"
+              /><span
+                >Aleatório<small
+                  >Estilo, poder e elemento sorteados</small
+                ></span
+              ></label
+            >
+          </div>
+          <div id="customBuild">
+            <h4>Clã ou linhagem</h4>
+            <select
+              id="clanChoice"
+              aria-label="Clã ou linhagem"
+              aria-describedby="clanPreview"
+              aria-hidden="true"
+              tabindex="-1"
+              hidden
+            ></select>
+            <div class="clan-picker" id="clanPicker">
+              <button
+                class="clan-picker-trigger"
+                id="clanPickerTrigger"
+                type="button"
+                aria-label="Clã ou linhagem"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                aria-controls="clanOptions"
+              ></button>
+              <div
+                class="clan-options"
+                id="clanOptions"
+                role="listbox"
+                aria-label="Escolha seu clã ou linhagem"
+                hidden
+              ></div>
+            </div>
+            <div
+              class="creation-choice-detail"
+              id="clanPreview"
+              aria-live="polite"
+            ></div>
+            <h4>Especialização</h4>
+            <select
+              id="specialtyChoice"
+              aria-label="Especialização"
+              aria-describedby="specialtyPreview"
+              aria-hidden="true"
+              tabindex="-1"
+              hidden
+            ></select>
+            <div class="clan-picker" id="specialtyPicker">
+              <button
+                class="clan-picker-trigger"
+                id="specialtyPickerTrigger"
+                type="button"
+                aria-label="Especialização"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                aria-controls="specialtyOptions"
+              ></button>
+              <div
+                class="clan-options"
+                id="specialtyOptions"
+                role="listbox"
+                aria-label="Escolha sua especialização"
+                hidden
+              ></div>
+            </div>
+            <div
+              class="creation-choice-detail"
+              id="specialtyPreview"
+              aria-live="polite"
+            ></div>
+            <h4>Elemento</h4>
+            <p class="element-hint">Escolha a natureza que guiará seus jutsus.</p>
+            <div class="g el" id="els"></div>
+          </div>
+          <div class="row">
+            <button class="b p" style="flex: 1" onclick="start()">
+              Iniciar jornada</button
+            ><button class="b" id="ct" onclick="cont()" hidden>
+              Continuar
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Tela principal do jogo ===== -->
+      <section id="gm" hidden>
+        <div class="c" id="st"></div>
+        <div id="log" role="log" aria-label="Registro da jornada" aria-live="off" aria-relevant="additions"></div>        <div class="c" id="pn"></div>
+        <div class="row">
+          <button class="b" onclick="newg()">Novo jogo</button>
+        </div>
+        <div id="urgentModal" hidden></div>
+      </section>
+    </main>
+    <!-- Ordem de carregamento importa: dados → núcleo → sistemas → interface. -->
+    <script src="js/dados-jogo.js"></script>
+    <script src="js/dados-missoes.js"></script>
+    <script src="js/principal.js"></script>
+    <script src="js/mundo-npcs.js"></script>
+    <script src="js/mundo-vivo.js"></script>
+    <script src="js/relacionamentos.js"></script>
+    <script src="js/combate-treinamento.js"></script>
+    <script src="js/saude.js"></script>
+    <script src="js/missoes.js"></script>
+    <script src="js/progresso-jornada.js"></script>
+    <script src="js/evolucao-mundo.js"></script>
+    <script src="js/interface.js"></script>
+  </body>
+</html>
